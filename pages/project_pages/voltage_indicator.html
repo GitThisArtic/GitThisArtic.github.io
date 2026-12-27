@@ -1,69 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Greyson Ekstrom's professional portfolio website."
+    />
 
-	<head>
-			<meta charset="UTF-8">
-			<meta name="viewport" content="width=device-width, initial-scale=1.0">
-			<title>Greyson Ekstrom | HVI</title>
-			<link rel="stylesheet" href="../../css/style.css">
-	</head>
-	<body>
-		<!-- Header -->
-		<header class="hero">
-				<h1 class="hero-title">Greyson Ekstrom</h1>
-				<h2 class="hero-subtitle">High Voltage Indicator</h2>
-		</header>
-		<nav class="navbar">
-			<ul class="nav-links">
-				<li><a href="../../index.html">Home</a></li>
-				<li><a href="../resume.html">Resume</a></li>
-				<li><a href="../projects.html">Projects</a></li>
-				<li><a href="../contact.html">Contact</a></li>
-				<li><a href='https://www.linkedin.com/in/greysonekstrom/' target="_blank">LinkedIn</a></li>
-			</ul>
-		</nav>
-		<section class="item-details">
-			<h3>Project Summary</h3>
-			<div class="item-body">
-				<p>
-					This circuit is currently a work in progress for the UGA Motorsports Formula SAE EV 
-					voltage indicator. Its purpose is to detect when 60 volts or greater is present in 
-					the battery pack and demonstrate that by powering an led indicator. According to 
-					competition rules, the voltage indicator must be activated by and directly powered 
-					by the high voltage system. Additionally, the voltage indicator provides a signal to 
-					the Ready To Move Light (RTML) to activate the flashing indicator.
-				</p> 
-			</div>
-			<div class="item-project-image">
-					<img src="../../media/clubs/motorsports/voltage_indicator/Schematic.png" class="project-image" >
-			</div>
-			<h3>Schematic</h3>
-			<div class="item-body">
-				<p>
-					Voltage is passed from the High Voltage Positive (HV+) terminal into the LT8315 and the 
-					LT1011. When the voltage in terminals is at least 60 volts, the input voltage at the LT1011 
-					comparator will be greater than the reference voltage, sending a signal to activate the 
-					indicator led. The led is a separate red colored 12V 20mA led that is powered by the LT8315 
-					stepped down voltage from the high voltage system. The LT8315 supplies a steady 12V at ~20mA 
-					across a wide range of input voltages (19-400VDC).
-				</p> 
-			</div>
-		</section>
-		
-		<!-- Footer -->
-		<footer>
-			<div class="upper-footer">
-				<a href="https://www.linkedin.com/in/greysonekstrom/" target="_blank">
-					<img src="../../media/LI-In-Bug.png">
-				</a>
-				<a href="https://github.com/GitThisArtic">
-					<img src="../../media/GitHub_Invertocat_Black_Clearspace.png">
-				</a>
-			</div>
-			<div class="lower-footer">
-				<div>Electrical & Electronics Engineering</div>
-				<div>Greyson Ekstrom </div>
-			</div>
-		</footer>
-	</body>
+    <title>Greyson Ekstrom | HVI</title>
+
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="hero">
+      <h1 class="hero-title">Greyson Ekstrom</h1>
+      <h2 class="hero-subtitle">High Voltage Indicator</h2>
+    </header>
+
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../resume.html">Resume</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li>
+          <a href="https://www.linkedin.com/in/greysonekstrom/" target="_blank"
+            >LinkedIn</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <section class="item-details">
+      <h3>Project Summary</h3>
+      <div class="item-body">
+        <p>
+          This circuit is currently a work in progress for the UGA Motorsports
+          Formula SAE EV voltage indicator. Its purpose is to detect when 60
+          volts or greater is present in the battery pack and demonstrate that
+          by powering an led indicator. According to competition rules, the
+          voltage indicator must be activated by and directly powered by the
+          high voltage system. Additionally, the voltage indicator provides a
+          signal to the Ready To Move Light (RTML) to activate the flashing
+          indicator.
+        </p>
+      </div>
+      <div class="item-project-image">
+        <img
+          src="../../media/clubs/motorsports/voltage_indicator/Schematic.png"
+          class="project-image"
+        />
+      </div>
+      <h3>Schematic</h3>
+      <div class="item-body">
+        <p>
+          Voltage is passed from the High Voltage Positive (HV+) terminal into
+          the LT8315 and the LT1011. When the voltage in terminals is at least
+          60 volts, the input voltage at the LT1011 comparator will be greater
+          than the reference voltage, sending a signal to activate the indicator
+          led. The led is a separate red colored 12V 20mA led that is powered by
+          the LT8315 stepped down voltage from the high voltage system. The
+          LT8315 supplies a steady 12V at ~20mA across a wide range of input
+          voltages (19-400VDC).
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="upper-footer">
+        <a href="https://www.linkedin.com/in/greysonekstrom/" target="_blank">
+          <img src="../../media/LI-In-Bug.png" />
+        </a>
+        <a href="https://github.com/GitThisArtic">
+          <img src="../../media/GitHub_Invertocat_Black_Clearspace.png" />
+        </a>
+      </div>
+      <div class="lower-footer">
+        <div>Electrical & Electronics Engineering</div>
+        <div>Greyson Ekstrom</div>
+      </div>
+    </footer>
+  </body>
 </html>
